@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Adote com Carinho</title>
+<style>
+:root{--bg:#f3f8f6;--tx:#173b35;--card:#fff;--ac:#0b6e5f;--on:#fff;--hi:#ffd166}
+@media(prefers-color-scheme:dark){:root{--bg:#102522;--tx:#e8f4f0;--card:#193531;--ac:#8fd8c8;--on:#102522;--hi:#7a5a0c}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tx);font:18px/1.6 Verdana,sans-serif}
+header,main,footer{max-width:42rem;margin:auto;padding:1.2rem}
+h1{font-size:2.2rem;line-height:1.2;margin:.5rem 0}
+h2{margin-top:2.5rem}
+a{color:var(--ac)}
+.btn,button{display:inline-block;background:var(--ac);color:var(--on);border:0;border-radius:2rem;padding:.7rem 1.4rem;font:inherit;font-weight:bold;text-decoration:none;cursor:pointer}
+:focus-visible{outline:3px solid #e69500;outline-offset:3px}
+fieldset{background:var(--card);border:0;border-radius:1rem;margin:0 0 1rem;padding:1rem}
+legend{float:left;width:100%;font-weight:bold}
+label{display:block;clear:both;padding:.3rem 0}
+#res{background:var(--hi);border-radius:1rem;padding:1rem}
+#res:empty{display:none}
+</style>
+</head>
+<body>
+<header>
+<h1>Adotar é um compromisso para muitos anos 🐶🐱</h1>
+<p>Cães e gatos podem viver mais de 10 anos. Veja os cuidados e descubra se é o momento certo para você.</p>
+<a class="btn" href="#teste">Fazer o teste</a>
+</header>
+<main>
+<h2>Cuidados essenciais</h2>
+<ul>
+<li><b>Água e comida:</b> água sempre fresca e alimento próprio para a espécie e a idade.</li>
+<li><b>Saúde:</b> vacinas, controle de vermes e pulgas e consultas com veterinário.</li>
+<li><b>Castração:</b> evita ninhadas indesejadas. Converse com o veterinário.</li>
+<li><b>Segurança:</b> abrigo, telas em janelas e passeios com guia.</li>
+<li><b>Atenção:</b> brincadeiras, companhia e paciência.</li>
+</ul>
+<h2>Como adotar</h2>
+<ol>
+<li>Converse com todas as pessoas da casa.</li>
+<li>Procure uma ONG, um protetor ou uma feira de adoção.</li>
+<li>Conheça o animal e pergunte sobre saúde e comportamento.</li>
+<li>Assine o termo de adoção, se houver.</li>
+<li>Prepare a casa e tenha paciência na adaptação.</li>
+</ol>
+<h2 id="teste">Estou pronto para adotar?</h2>
+<form id="quiz">
+<fieldset><legend>Todos na casa concordam com a adoção?</legend><label><input type="radio" name="a" value="1" required> Sim</label><label><input type="radio" name="a" value="0"> Não</label></fieldset>
+<fieldset><legend>Você pode pagar ração, vacinas e veterinário?</legend><label><input type="radio" name="b" value="1" required> Sim</label><label><input type="radio" name="b" value="0"> Não</label></fieldset>
+<fieldset><legend>Terá tempo todos os dias para o animal?</legend><label><input type="radio" name="c" value="1" required> Sim</label><label><input type="radio" name="c" value="0"> Não</label></fieldset>
+<fieldset><legend>Sabe quem cuidará dele quando você viajar?</legend><label><input type="radio" name="d" value="1" required> Sim</label><label><input type="radio" name="d" value="0"> Não</label></fieldset>
+<fieldset><legend>Sua casa é segura para o animal (telas nas janelas, portões e muros que evitem fugas)?</legend><label><input type="radio" name="e" value="1" required> Sim</label><label><input type="radio" name="e" value="0"> Não</label></fieldset>
+<button>Ver resultado</button>
+</form>
+<p id="res" role="status"></p>
+<h2>Abandono e maus-tratos são crime</h2>
+<p>A Lei nº 9.605/1998, no artigo 32, pune maus-tratos a animais. Para cães e gatos, a Lei nº 14.064/2020 prevê prisão de 2 a 5 anos, multa e proibição da guarda. Denuncie à polícia ou ao órgão municipal responsável.</p>
+</main>
+<footer><small>Projeto de extensão do curso de Análise e Desenvolvimento de Sistemas (Uninter). ODS 4 e 15.</small></footer>
+<script>
+document.getElementById('quiz').addEventListener('submit',function(e){
+e.preventDefault();
+var n=0;
+new FormData(e.target).forEach(function(v){n+=Number(v)});
+document.getElementById('res').textContent=n===5?'Ótimo! Você parece preparado. Procure uma ONG ou protetor.':'Você respondeu "sim" a '+n+' de 5. Resolva os pontos pendentes antes de adotar.';
+});
+</script>
+</body>
+</html>
