@@ -20,6 +20,8 @@ legend{float:left;width:100%;font-weight:bold}
 label{display:block;clear:both;padding:.3rem 0}
 #res{background:var(--hi);border-radius:1rem;padding:1rem}
 #res:empty{display:none}
+.galeria{display:flex;gap:.6rem;margin-top:1.2rem}
+.galeria img{flex:1;min-width:0;height:11rem;object-fit:cover;border-radius:1rem}
 </style>
 </head>
 <body>
@@ -27,6 +29,11 @@ label{display:block;clear:both;padding:.3rem 0}
 <h1>Adotar é um compromisso para muitos anos 🐶🐱</h1>
 <p>Cães e gatos podem viver mais de 10 anos. Veja os cuidados e descubra se é o momento certo para você.</p>
 <a class="btn" href="#teste">Fazer o teste</a>
+<div class="galeria">
+<img src="foto1.jpg" alt="Cachorro disponível para receber carinho" onerror="this.remove()">
+<img src="foto2.jpg" alt="Gato descansando" onerror="this.remove()">
+<img src="foto3.jpg" alt="Cachorro e gato juntos" onerror="this.remove()">
+</div>
 </header>
 <main>
 <h2>Cuidados essenciais</h2>
@@ -45,6 +52,15 @@ label{display:block;clear:both;padding:.3rem 0}
 <li>Assine o termo de adoção, se houver.</li>
 <li>Prepare a casa e tenha paciência na adaptação.</li>
 </ol>
+<h2>Onde adotar em Curitiba</h2>
+<ul>
+<li><b>CRAR (Prefeitura):</b> adoção gratuita de cães e gatos. Rua Lodovico Kaminski, 1.381, CIC.</li>
+<li><b><a href="https://animaissemteto.wixsite.com/animaissemteto">Animais Sem Teto</a>:</b> resgate e adoção de cães e gatos.</li>
+<li><b>Instituto Aumigão:</b> ONG que acolhe animais abandonados (procure no Instagram).</li>
+<li><b>Associação Amigo Animal:</b> adoção de cães e gatos.</li>
+</ul>
+<p><small>Consultado em dezembro de 2026. Confirme horários e regras antes de visitar.</small></p>
+<p><b>Mora em outra cidade?</b> Procure na internet por "adoção de cães e gatos" junto com o nome da sua cidade, ou pergunte na prefeitura sobre o centro de zoonoses, o setor de bem-estar animal e ONGs da região. Antes de visitar, confira se o perfil está ativo e, antes de doar, se a instituição é confiável.</p>
 <h2 id="teste">Estou pronto para adotar?</h2>
 <form id="quiz">
 <fieldset><legend>Todos na casa concordam com a adoção?</legend><label><input type="radio" name="a" value="1" required> Sim</label><label><input type="radio" name="a" value="0"> Não</label></fieldset>
